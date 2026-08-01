@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#fffafc,#ffeef5,#fff8fb);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:#555;
+}
+
+/* Fondo */
+
+.background-hearts{
+    position:fixed;
+    inset:0;
+    background-image:
+    radial-gradient(#ffc1dc 2px,transparent 2px),
+    radial-gradient(#ffd8e8 2px,transparent 2px);
+    background-size:80px 80px;
+    opacity:.18;
+    z-index:-1;
+}
+
+/* Contenedor */
+
+.container{
+    width:92%;
+    max-width:900px;
+    margin:40px auto;
+    padding:35px;
+    background:rgba(255,255,255,.88);
+    backdrop-filter:blur(10px);
+    border-radius:30px;
+    box-shadow:0 15px 40px rgba(255,170,200,.25);
+    animation:fadeIn 1.2s ease;
+}
+
+/* Sapito */
+
+.frog{
+    text-align:center;
+    font-size:60px;
+    animation:float 3s ease-in-out infinite;
+}
+
+/* Título */
+
+h1{
+    font-family:'Great Vibes',cursive;
+    text-align:center;
+    color:#ff5d97;
+    font-size:58px;
+    margin:20px 0 30px;
+}
+
+/* Carta */
+
+.letter p{
+    font-size:18px;
+    line-height:2;
+    text-align:justify;
+    margin-bottom:18px;
+}
+
+/* Subtítulo */
+
+h2{
+    margin-top:40px;
+    margin-bottom:20px;
+    text-align:center;
+    color:#ff6ea7;
+}
+
+/* Galería */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:18px;
+    transition:.35s;
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* Botón */
+
+.button-container{
+    text-align:center;
+    margin-top:40px;
+}
+
+button{
+    border:none;
+    background:#ff6ea7;
+    color:white;
+    padding:16px 34px;
+    border-radius:40px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+    font-weight:bold;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#ff4f91;
+}
+
+/* Firma */
+
+.signature{
+    margin-top:40px;
+    text-align:center;
+    font-family:'Great Vibes',cursive;
+    color:#ff5d97;
+    font-size:42px;
+}
+
+/* Animaciones */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+/* Móvil */
+
+@media(max-width:700px){
+
+    h1{
+        font-size:42px;
+    }
+
+    .letter p{
+        font-size:16px;
+    }
+
+    .gallery img{
+        height:180px;
+    }
+
+    .signature{
+        font-size:34px;
+    }
+
+}
